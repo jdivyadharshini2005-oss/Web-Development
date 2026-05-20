@@ -1,0 +1,42 @@
+/* Write your code here: */
+/* 1.group selector
+selector,selector{
+  property:value;
+}*/
+h1,h2{
+    color: blueviolet;
+}
+/* 2.child selector
+selector>selector{
+  property:value;
+}
+  */
+div>p{
+    color: firebrick;
+}
+
+/* 3.descendant
+selector selector{
+  property:value;
+}
+*/
+div ul{
+    color:blue;
+
+}
+/* 4.chaining
+selector.selector#selector{
+  property:value;
+}
+*/
+li.done{
+    color: seagreen;
+}
+/* 5.ombining selector
+selector,selector>selector{
+  property:value;
+}
+*/
+ul p.done{
+    font-size: 0.5rem;
+}
