@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">S</div>
+        <div>
+          <h2>StudyHub</h2>
+          <span>Student Portal</span>
+        </div>
+      </div>
+
+      <nav>
+        <a class="nav-link active" href="#dashboard">⌂ <span>Dashboard</span></a>
+        <a class="nav-link" href="#students">👥 <span>Students</span></a>
+        <a class="nav-link" href="#attendance">✓ <span>Attendance</span></a>
+        <a class="nav-link" href="#marks">▣ <span>Marks</span></a>
+        <a class="nav-link" href="#timetable">◷ <span>Timetable</span></a>
+        <a class="nav-link" href="#assignments">▤ <span>Assignments</span></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <strong>Need Help?</strong>
+          <p>Contact your academic coordinator.</p>
+          <button onclick="showToast('Support request opened')">Contact Support</button>
+        </div>
+        <button class="logout" onclick="showToast('Logout button clicked')">↪ Logout</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+        <div class="search">
+          <span>⌕</span>
+          <input id="globalSearch" type="text" placeholder="Search students, subjects..." oninput="searchStudents()">
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" onclick="showToast('You have 3 notifications')">🔔<i></i></button>
+          <div class="profile">
+            <div class="avatar">DD</div>
+            <div class="profile-text">
+              <strong>Divya Dharshini</strong>
+              <small>B.Tech IT • 2nd Year</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="content" id="dashboard">
+        <div class="welcome">
+          <div>
+            <p class="eyebrow">SATURDAY, AUGUST 8, 2026</p>
+            <h1>Good morning, Divya! 👋</h1>
+            <p>Here's your academic overview for this semester.</p>
+          </div>
+          <button class="primary-btn" onclick="openStudentModal()">＋ Add Student</button>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon purple">👥</div>
+            <div><span>Total Students</span><h2 id="totalStudents">248</h2><small class="up">↑ 8% this month</small></div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green">✓</div>
+            <div><span>Average Attendance</span><h2>87.4%</h2><small class="up">↑ 2.4% this month</small></div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon orange">★</div>
+            <div><span>Average CGPA</span><h2>8.42</h2><small class="up">↑ 0.3 this semester</small></div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon blue">▤</div>
+            <div><span>Assignments</span><h2>12</h2><small class="down">3 due this week</small></div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel chart-panel">
+            <div class="panel-head">
+              <div><h3>Attendance Overview</h3><p>Monthly attendance percentage</p></div>
+              <select id="chartRange" onchange="updateChart()">
+                <option>Last 6 months</option>
+                <option>Last 3 months</option>
+              </select>
+            </div>
+            <div class="chart">
+              <div class="y-labels"><span>100%</span><span>80%</span><span>60%</span><span>40%</span><span>20%</span><span>0%</span></div>
+              <div class="chart-area">
+                <div class="gridline"></div><div class="gridline"></div><div class="gridline"></div><div class="gridline"></div><div class="gridline"></div>
+                <svg viewBox="0 0 600 230" preserveAspectRatio="none" aria-label="Attendance chart">
+                  <defs>
+                    <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
+                      <stop offset="0%" stop-color="#6d5dfc" stop-opacity=".28"/>
+                      <stop offset="100%" stop-color="#6d5dfc" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path id="areaPath" d="M0 70 L120 55 L240 80 L360 45 L480 60 L600 38 L600 230 L0 230 Z" fill="url(#fill)"/>
+                  <polyline id="linePath" points="0,70 120,55 240,80 360,45 480,60 600,38" fill="none" stroke="#6d5dfc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <g id="dots"></g>
+                </svg>
+                <div class="x-labels"><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div><h3>Upcoming Classes</h3><p>Today's schedule</p></div>
+              <a href="#timetable">View all</a>
+            </div>
+            <div class="class-list">
+              <div class="class-item"><div class="time">09:00<br><small>AM</small></div><div class="class-dot purple-dot"></div><div><strong>Database Management</strong><p>Room 204 • Prof. Kumar</p></div></div>
+              <div class="class-item"><div class="time">11:00<br><small>AM</small></div><div class="class-dot blue-dot"></div><div><strong>Java Programming</strong><p>Lab 3 • Ms. Priya</p></div></div>
+              <div class="class-item"><div class="time">02:00<br><small>PM</small></div><div class="class-dot orange-dot"></div><div><strong>Computer Networks</strong><p>Room 108 • Mr. Arun</p></div></div>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel students-panel" id="students">
+          <div class="panel-head">
+            <div><h3>Recent Students</h3><p>Latest student records</p></div>
+            <button class="outline-btn" onclick="openStudentModal()">Manage Students →</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Student</th><th>ID</th><th>Department</th><th>Attendance</th><th>CGPA</th><th>Status</th></tr></thead>
+              <tbody id="studentTable">
+                <tr><td><div class="student"><div class="mini-avatar a1">AK</div><div><strong>Ananya Kumar</strong><small>ananya@studyhub.edu</small></div></div></td><td>STU1024</td><td>Computer Science</td><td><b class="green-text">92%</b></td><td>9.1</td><td><span class="badge active-badge">Active</span></td></tr>
+                <tr><td><div class="student"><div class="mini-avatar a2">RV</div><div><strong>Rahul Varma</strong><small>rahul@studyhub.edu</small></div></div></td><td>STU1025</td><td>Information Technology</td><td><b class="green-text">88%</b></td><td>8.6</td><td><span class="badge active-badge">Active</span></td></tr>
+                <tr><td><div class="student"><div class="mini-avatar a3">SP</div><div><strong>Sneha Priya</strong><small>sneha@studyhub.edu</small></div></div></td><td>STU1026</td><td>AI & Data Science</td><td><b class="orange-text">76%</b></td><td>8.0</td><td><span class="badge warning-badge">Warning</span></td></tr>
+                <tr><td><div class="student"><div class="mini-avatar a4">VK</div><div><strong>Vikram Kumar</strong><small>vikram@studyhub.edu</small></div></div></td><td>STU1027</td><td>Electronics</td><td><b class="green-text">95%</b></td><td>9.4</td><td><span class="badge active-badge">Active</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="bottom-grid">
+          <section class="panel" id="assignments">
+            <div class="panel-head"><div><h3>Assignments</h3><p>Your latest tasks</p></div><a href="#assignments">View all</a></div>
+            <div class="assignment">
+              <div class="assign-icon">⌘</div><div><strong>Java OOP Concepts</strong><p>Due Aug 10, 2026</p></div><span class="badge due-badge">Due Soon</span>
+            </div>
+            <div class="assignment">
+              <div class="assign-icon">◫</div><div><strong>DBMS Mini Project</strong><p>Due Aug 14, 2026</p></div><span class="badge pending-badge">Pending</span>
+            </div>
+            <div class="assignment">
+              <div class="assign-icon">◎</div><div><strong>Network Lab Record</strong><p>Submitted Aug 5</p></div><span class="badge done-badge">Completed</span>
+            </div>
+          </section>
+
+          <section class="panel" id="marks">
+            <div class="panel-head"><div><h3>Academic Performance</h3><p>Current semester</p></div><a href="#marks">Details</a></div>
+            <div class="performance">
+              <div class="score-ring"><div><strong>84%</strong><span>Overall</span></div></div>
+              <div class="subjects">
+                <div><span>Java Programming</span><b>91%</b></div><div class="bar"><i style="width:91%"></i></div>
+                <div><span>DBMS</span><b>86%</b></div><div class="bar"><i style="width:86%"></i></div>
+                <div><span>Computer Networks</span><b>78%</b></div><div class="bar"><i style="width:78%"></i></div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel extra-section" id="attendance"><h3>Attendance</h3><p>Overall attendance: <strong>87.4%</strong>. Maintain above 75% to stay eligible for exams.</p></section>
+        <section class="panel extra-section" id="timetable"><h3>Timetable</h3><p>09:00 Database Management • 11:00 Java Programming • 02:00 Computer Networks</p></section>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal" id="studentModal">
+    <div class="modal-box">
+      <button class="close" onclick="closeStudentModal()">×</button>
+      <h2>Add Student</h2>
+      <p>Add a new student to the dashboard.</p>
+      <form onsubmit="addStudent(event)">
+        <input id="name" required placeholder="Student name">
+        <input id="id" required placeholder="Student ID">
+        <input id="department" required placeholder="Department">
+        <input id="email" type="email" required placeholder="Email">
+        <button class="primary-btn" type="submit">Add Student</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
