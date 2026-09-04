@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select College – Sri Shanmugha Educational Institution</title>
+    <meta name="description" content="Select your college from Sri Shanmugha Educational Institution to explore details and get answers to your queries.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="select-body">
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-brand">
+            <i class="fas fa-university me-2"></i>
+            <span>Sri Shanmugha Educational Institution</span>
+        </div>
+        <div class="nav-user">
+            <span class="welcome-text">
+                <i class="fas fa-hand-wave me-1"></i>
+                Welcome, <strong>{{ visitor_name }}</strong>!
+            </span>
+            <a href="/logout" class="btn-logout">
+                <i class="fas fa-sign-out-alt me-1"></i> Logout
+            </a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="select-header">
+        <div class="select-header-content">
+            <div class="header-badge">
+                <i class="fas fa-graduation-cap me-2"></i>Sri Shanmugha Group of Institutions
+            </div>
+            <h1 class="select-title">Choose Your College</h1>
+            <p class="select-subtitle">Select a college to explore its details and chat with our AI enquiry assistant</p>
+        </div>
+        <div class="header-wave">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                <path d="M0,0 C360,60 1080,60 1440,0 L1440,60 L0,60 Z" fill="var(--body-bg)"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- College Cards -->
+    <div class="colleges-section">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                {% for college in colleges %}
+                <div class="col-12 col-sm-6 col-xl-3">
+                    <div class="college-card" data-college="{{ college.id }}"
+                         onclick="selectCollege('{{ college.id }}')"
+                         style="--card-color: {{ college.color }}; --card-accent: {{ college.accent }}">
+                        <div class="card-glow"></div>
+                        <div class="card-inner">
+                            <div class="college-icon-wrap">
+                                <div class="college-icon-bg">
+                                    <i class="{{ college.icon }}"></i>
+                                </div>
+                                <div class="college-icon-ring"></div>
+                            </div>
+                            <div class="college-card-body">
+                                <div class="college-badge">{{ college.short_name }}</div>
+                                <h3 class="college-card-title">{{ college.name }}</h3>
+                                <p class="college-card-tagline">{{ college.tagline }}</p>
+
+                                <div class="college-quick-stats">
+                                    <div class="quick-stat">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <span>Est. {{ college.established }}</span>
+                                    </div>
+                                    <div class="quick-stat">
+                                        <i class="fas fa-users"></i>
+                                        <span>{{ college.total_students }} Students</span>
+                                    </div>
+                                    <div class="quick-stat">
+                                        <i class="fas fa-book-open"></i>
+                                        <span>{{ college.departments|length }} Depts</span>
+                                    </div>
+                                </div>
+
+                                <div class="card-departments">
+                                    {% for dept in college.departments[:3] %}
+                                    <span class="dept-tag">{{ dept.code }}</span>
+                                    {% endfor %}
+                                    {% if college.departments|length > 3 %}
+                                    <span class="dept-tag more">+{{ college.departments|length - 3 }} more</span>
+                                    {% endif %}
+                                </div>
+                            </div>
+                            <div class="card-cta">
+                                <span class="cta-text">Explore College</span>
+                                <i class="fas fa-arrow-right cta-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Info Strip -->
+    <div class="info-strip">
+        <div class="container">
+            <div class="row text-center g-3">
+                <div class="col-6 col-md-3">
+                    <div class="info-strip-item">
+                        <i class="fas fa-award"></i>
+                        <span>AICTE & PCI Approved</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="info-strip-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Salem, Tamil Nadu</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="info-strip-item">
+                        <i class="fas fa-briefcase"></i>
+                        <span>92% Placement Rate</span>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="info-strip-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 98765 43210</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p>Loading College...</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/select.js') }}"></script>
+</body>
+</html>

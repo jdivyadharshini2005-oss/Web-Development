@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login – Sri Shanmugha Educational Institution</title>
+    <meta name="description" content="Login portal for Sri Shanmugha Educational Institution College Enquiry Chatbot. Visitor and parent login.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="login-body">
+    <!-- Animated background particles -->
+    <div class="particles">
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        <div class="particle"></div><div class="particle"></div>
+    </div>
+
+    <div class="login-wrapper">
+        <!-- Left panel - branding -->
+        <div class="login-left d-none d-lg-flex">
+            <div class="login-brand">
+                <div class="brand-logo-circle">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h1 class="brand-name">Sri Shanmugha<br>Educational Institution</h1>
+                <p class="brand-tagline">Shaping Futures, Building Leaders</p>
+                <div class="brand-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">4</span>
+                        <span class="stat-label">Colleges</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">5000+</span>
+                        <span class="stat-label">Students</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">15+</span>
+                        <span class="stat-label">Years</span>
+                    </div>
+                </div>
+                <div class="college-list-preview">
+                    <div class="preview-item"><i class="fas fa-cogs"></i> Engineering & Technology</div>
+                    <div class="preview-item"><i class="fas fa-pills"></i> Pharmacy</div>
+                    <div class="preview-item"><i class="fas fa-heartbeat"></i> Allied Health Science</div>
+                    <div class="preview-item"><i class="fas fa-user-nurse"></i> Nursing</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right panel - login form -->
+        <div class="login-right">
+            <div class="login-card">
+                <!-- Mobile logo -->
+                <div class="mobile-logo d-lg-none">
+                    <div class="brand-logo-circle small">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h2 class="mt-2">Sri Shanmugha</h2>
+                    <p class="text-muted small">Educational Institution</p>
+                </div>
+
+                <div class="login-header">
+                    <h2 class="login-title">Welcome</h2>
+                    <p class="login-subtitle">Sign in to access the College Enquiry Portal</p>
+                </div>
+
+                {% if error %}
+                <div class="alert-custom alert-danger-custom" role="alert">
+                    <i class="fas fa-exclamation-circle me-2"></i>{{ error }}
+                </div>
+                {% endif %}
+
+                <form method="POST" action="/login" id="loginForm">
+                    <!-- Visitor Type -->
+                    <div class="visitor-type-select mb-4">
+                        <label class="form-label-custom">I am a:</label>
+                        <div class="type-options">
+                            <label class="type-option active" id="type-parent">
+                                <input type="radio" name="visitor_type" value="parent" checked hidden>
+                                <i class="fas fa-user-tie"></i>
+                                <span>Parent</span>
+                            </label>
+                            <label class="type-option" id="type-visitor">
+                                <input type="radio" name="visitor_type" value="visitor" hidden>
+                                <i class="fas fa-user"></i>
+                                <span>Visitor</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Name Field -->
+                    <div class="form-group-custom mb-4">
+                        <label for="name" class="form-label-custom">
+                            <i class="fas fa-user me-2"></i>Your Full Name
+                        </label>
+                        <input type="text" id="name" name="name" class="form-input-custom"
+                               placeholder="Enter your full name" required autocomplete="off">
+                    </div>
+
+                    <!-- CAPTCHA -->
+                    <div class="form-group-custom mb-4">
+                        <label class="form-label-custom">
+                            <i class="fas fa-shield-alt me-2"></i>Security Verification
+                        </label>
+                        <div class="captcha-box">
+                            <div class="captcha-question" id="captchaQuestion">
+                                {{ captcha_question }}
+                            </div>
+                            <button type="button" class="captcha-refresh" id="refreshCaptcha" title="Refresh CAPTCHA">
+                                <i class="fas fa-sync-alt"></i>
+                            </button>
+                        </div>
+                        <input type="number" id="captcha_answer" name="captcha_answer" class="form-input-custom mt-2"
+                               placeholder="Enter your answer" required autocomplete="off">
+                    </div>
+
+                    <!-- Submit -->
+                    <button type="submit" class="btn-login" id="loginBtn">
+                        <span class="btn-text">
+                            <i class="fas fa-sign-in-alt me-2"></i>Enter Portal
+                        </span>
+                        <span class="btn-loader d-none">
+                            <i class="fas fa-spinner fa-spin me-2"></i>Logging in...
+                        </span>
+                    </button>
+                </form>
+
+                <div class="login-footer">
+                    <p><i class="fas fa-lock me-1"></i> Your information is safe and secure</p>
+                    <p class="mt-1"><i class="fas fa-phone me-1"></i> Help: +91 98765 43210</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+</body>
+</html>

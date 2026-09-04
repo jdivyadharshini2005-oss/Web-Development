@@ -1,0 +1,141 @@
+{
+  "colleges": [
+    {
+      "id": "engineering",
+      "name": "Sri Shanmugha College of Engineering and Technology",
+      "short_name": "SSCET",
+      "icon": "fas fa-cogs",
+      "color": "#1a3a6b",
+      "accent": "#f0a500",
+      "tagline": "Igniting Innovation, Shaping Engineers",
+      "established": "2008",
+      "affiliation": "Anna University, Chennai",
+      "accreditation": "AICTE Approved | NBA Accredited",
+      "location": "Salem – Namakkal Highway, Pullipalayam, Salem District – 636308",
+      "phone": "+91 98765 43210",
+      "email": "info@sscet.ac.in",
+      "website": "www.sscet.ac.in",
+      "principal": "Dr. R. Manikandan, Ph.D",
+      "total_students": "3500+",
+      "total_faculty": "200+",
+      "campus_area": "65 acres",
+      "departments": [
+        {"name": "Computer Science & Engineering", "code": "CSE", "seats": 120, "annual_fee": 105000},
+        {"name": "Information Technology", "code": "IT", "seats": 60, "annual_fee": 95000},
+        {"name": "Artificial Intelligence & Data Science", "code": "AIDS", "seats": 60, "annual_fee": 110000},
+        {"name": "Mechanical Engineering", "code": "MECH", "seats": 60, "annual_fee": 85000},
+        {"name": "Electronics & Communication Engineering", "code": "ECE", "seats": 60, "annual_fee": 90000},
+        {"name": "Electrical & Electronics Engineering", "code": "EEE", "seats": 60, "annual_fee": 85000},
+        {"name": "Civil Engineering", "code": "CIVIL", "seats": 60, "annual_fee": 80000}
+      ],
+      "facilities": ["Computer Labs (300+ Systems)", "Library", "Hostel", "Sports Ground", "Canteen", "WiFi Campus", "Auditorium", "Placement Cell", "CCTV Surveillance"],
+      "placements": {
+        "percentage": "92%",
+        "companies": ["TCS", "Infosys", "Wipro", "HCL", "Zoho", "Cognizant", "Tech Mahindra"],
+        "highest_package": "12 LPA",
+        "average_package": "4.5 LPA"
+      }
+    },
+    {
+      "id": "pharmacy",
+      "name": "Sri Shanmugha College of Pharmacy",
+      "short_name": "SSCOP",
+      "icon": "fas fa-pills",
+      "color": "#1b5e20",
+      "accent": "#76c442",
+      "tagline": "Caring Hearts, Healing Hands",
+      "established": "2010",
+      "affiliation": "The Tamil Nadu Dr. M.G.R. Medical University, Chennai",
+      "accreditation": "PCI Approved | AICTE Approved",
+      "location": "Salem – Namakkal Highway, Pullipalayam, Salem District – 636308",
+      "phone": "+91 98765 43211",
+      "email": "info@sscp.ac.in",
+      "website": "www.sscp.ac.in",
+      "principal": "Dr. S. Lakshmi, Ph.D (Pharmacy)",
+      "total_students": "800+",
+      "total_faculty": "60+",
+      "campus_area": "15 acres",
+      "departments": [
+        {"name": "Bachelor of Pharmacy (B.Pharm)", "code": "B.Pharm", "seats": 100, "annual_fee": 65000},
+        {"name": "Master of Pharmacy – Pharmaceutics", "code": "M.Pharm", "seats": 15, "annual_fee": 75000},
+        {"name": "Pharmacy Doctor (Pharm.D)", "code": "Pharm.D", "seats": 30, "annual_fee": 80000},
+        {"name": "Diploma in Pharmacy (D.Pharm)", "code": "D.Pharm", "seats": 60, "annual_fee": 45000}
+      ],
+      "facilities": ["Pharmacognosy Lab", "Pharmaceutical Chemistry Lab", "Pharmacology Lab", "Drug Store", "Library", "Hostel", "WiFi Campus", "CCTV Surveillance"],
+      "placements": {
+        "percentage": "88%",
+        "companies": ["Sun Pharma", "Cipla", "Dr. Reddy's", "Lupin", "Apollo Hospitals", "Fortis Healthcare"],
+        "highest_package": "8 LPA",
+        "average_package": "3.5 LPA"
+      }
+    },
+    {
+      "id": "allied_health",
+      "name": "Sri Shanmugha College of Allied Health Science",
+      "short_name": "SSCAHS",
+      "icon": "fas fa-heartbeat",
+      "color": "#4a0080",
+      "accent": "#e040fb",
+      "tagline": "Advancing Health, Transforming Lives",
+      "established": "2012",
+      "affiliation": "The Tamil Nadu Dr. M.G.R. Medical University, Chennai",
+      "accreditation": "MCI Approved | AICTE Approved",
+      "location": "Salem – Namakkal Highway, Pullipalayam, Salem District – 636308",
+      "phone": "+91 98765 43212",
+      "email": "info@sscahs.ac.in",
+      "website": "www.sscahs.ac.in",
+      "principal": "Dr. P. Vijayalakshmi, Ph.D",
+      "total_students": "600+",
+      "total_faculty": "50+",
+      "campus_area": "10 acres",
+      "departments": [
+        {"name": "B.Sc Medical Laboratory Technology", "code": "MLT", "seats": 40, "annual_fee": 55000},
+        {"name": "B.Sc Radiology & Imaging Technology", "code": "RIT", "seats": 30, "annual_fee": 60000},
+        {"name": "B.Sc Physiotherapy", "code": "PT", "seats": 40, "annual_fee": 65000},
+        {"name": "B.Sc Optometry", "code": "OPT", "seats": 30, "annual_fee": 55000},
+        {"name": "B.Sc Cardiac Technology", "code": "CT", "seats": 30, "annual_fee": 60000},
+        {"name": "B.Sc Dialysis Technology", "code": "DT", "seats": 30, "annual_fee": 58000}
+      ],
+      "facilities": ["Anatomy Lab", "Physiology Lab", "Pathology Lab", "Microbiology Lab", "Clinical Lab", "Library", "Hostel", "WiFi Campus", "CCTV Surveillance"],
+      "placements": {
+        "percentage": "85%",
+        "companies": ["Apollo Hospitals", "Fortis", "KIMS Hospital", "Vijaya Hospital", "Kauvery Hospital"],
+        "highest_package": "6 LPA",
+        "average_package": "3.0 LPA"
+      }
+    },
+    {
+      "id": "nursing",
+      "name": "Sri Shanmugha College of Nursing",
+      "short_name": "SSCON",
+      "icon": "fas fa-user-nurse",
+      "color": "#880e4f",
+      "accent": "#f48fb1",
+      "tagline": "Compassion, Care, and Excellence",
+      "established": "2011",
+      "affiliation": "The Tamil Nadu Dr. M.G.R. Medical University, Chennai",
+      "accreditation": "INC Approved | Tamil Nadu Nurses & Midwives Council",
+      "location": "Salem – Namakkal Highway, Pullipalayam, Salem District – 636308",
+      "phone": "+91 98765 43213",
+      "email": "info@sscon.ac.in",
+      "website": "www.sscon.ac.in",
+      "principal": "Mrs. K. Sumathi, M.Sc (Nursing)",
+      "total_students": "500+",
+      "total_faculty": "45+",
+      "campus_area": "10 acres",
+      "departments": [
+        {"name": "B.Sc Nursing", "code": "BSN", "seats": 60, "annual_fee": 70000},
+        {"name": "General Nursing & Midwifery (GNM)", "code": "GNM", "seats": 40, "annual_fee": 50000},
+        {"name": "M.Sc Nursing", "code": "MSN", "seats": 15, "annual_fee": 80000},
+        {"name": "Post Basic B.Sc Nursing", "code": "PBSN", "seats": 30, "annual_fee": 60000}
+      ],
+      "facilities": ["Nursing Simulation Lab", "Anatomy Lab", "Midwifery Lab", "Community Health Lab", "Library", "Hostel", "WiFi Campus", "CCTV Surveillance"],
+      "placements": {
+        "percentage": "90%",
+        "companies": ["Apollo Hospitals", "AIIMS", "Government Hospitals", "Kauvery Hospital", "Fortis", "International Placements (Middle East, UK)"],
+        "highest_package": "7 LPA",
+        "average_package": "3.2 LPA"
+      }
+    }
+  ]
+}

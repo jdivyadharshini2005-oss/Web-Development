@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot – {{ college.short_name }} Enquiry</title>
+    <meta name="description" content="Ask questions about {{ college.name }} to our AI chatbot. Get instant answers about admissions, fees, hostel and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        :root {
+            --college-color: {{ college.color }};
+            --college-accent: {{ college.accent }};
+        }
+    </style>
+</head>
+<body class="chat-body">
+
+    <!-- Chat Layout -->
+    <div class="chat-layout">
+        <!-- Sidebar -->
+        <aside class="chat-sidebar" id="chatSidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <i class="{{ college.icon }}"></i>
+                </div>
+                <div class="sidebar-info">
+                    <h4>{{ college.short_name }}</h4>
+                    <span>Enquiry Assistant</span>
+                </div>
+                <button class="sidebar-close d-lg-none" id="closeSidebar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="sidebar-user">
+                <i class="fas fa-user-circle"></i>
+                <span>{{ visitor_name }}</span>
+            </div>
+
+            <div class="sidebar-section">
+                <p class="sidebar-section-title">Quick Questions</p>
+                <div class="quick-questions" id="quickQuestions">
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('What courses are available?')">
+                        <i class="fas fa-book"></i> Courses Available
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('What are the fees?')">
+                        <i class="fas fa-rupee-sign"></i> Fee Structure
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('Tell me about hostel facilities')">
+                        <i class="fas fa-home"></i> Hostel
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('What about placements?')">
+                        <i class="fas fa-briefcase"></i> Placements
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('Tell me about lab facilities')">
+                        <i class="fas fa-flask"></i> Lab Facilities
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('What is the admission process?')">
+                        <i class="fas fa-clipboard-list"></i> Admission Process
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('Is the campus safe with cameras?')">
+                        <i class="fas fa-shield-alt"></i> Safety & Security
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('WiFi and network facilities?')">
+                        <i class="fas fa-wifi"></i> WiFi & Network
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('Tell me about faculty and staff')">
+                        <i class="fas fa-chalkboard-teacher"></i> Faculty & Staff
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('Restroom and water facilities?')">
+                        <i class="fas fa-tint"></i> Washroom & Water
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('Tell me about the auditorium')">
+                        <i class="fas fa-theater-masks"></i> Auditorium & Events
+                    </button>
+                    <button class="quick-q-btn" onclick="sendQuickQuestion('Tell me about scholarships')">
+                        <i class="fas fa-graduation-cap"></i> Scholarships
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <a href="/college/{{ college.id }}" class="sidebar-link">
+                    <i class="fas fa-arrow-left me-2"></i> Back to Dashboard
+                </a>
+                <a href="/select" class="sidebar-link">
+                    <i class="fas fa-th me-2"></i> Change College
+                </a>
+            </div>
+        </aside>
+
+        <!-- Sidebar overlay -->
+        <div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <!-- Chat Top Bar -->
+            <div class="chat-topbar">
+                <button class="menu-toggle d-lg-none" id="menuToggle" onclick="openSidebar()">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="chat-topbar-info">
+                    <div class="bot-avatar-small">
+                        <i class="{{ college.icon }}"></i>
+                    </div>
+                    <div>
+                        <h5 class="topbar-title">{{ college.short_name }} Enquiry Bot</h5>
+                        <span class="topbar-status"><span class="online-dot"></span> Online – Ready to help</span>
+                    </div>
+                </div>
+                <div class="topbar-actions">
+                    <button class="topbar-btn" onclick="clearChat()" title="Clear chat">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                    <a href="/college/{{ college.id }}" class="topbar-btn" title="Dashboard">
+                        <i class="fas fa-info-circle"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Messages Area -->
+            <div class="chat-messages" id="chatMessages">
+                <!-- Welcome message -->
+                <div class="message bot-message" id="welcomeMsg">
+                    <div class="bot-avatar">
+                        <i class="{{ college.icon }}"></i>
+                    </div>
+                    <div class="message-bubble bot-bubble">
+                        <p>👋 Hello <strong>{{ visitor_name }}</strong>! Welcome to <strong>{{ college.name }}</strong> Enquiry Assistant!</p>
+                        <p class="mt-2">I'm here to answer all your questions about:</p>
+                        <div class="welcome-topics">
+                            <span>🎓 Courses & Fees</span>
+                            <span>🏠 Hostel</span>
+                            <span>🔬 Labs</span>
+                            <span>💼 Placements</span>
+                            <span>📝 Admissions</span>
+                            <span>🔒 Safety</span>
+                            <span>📡 WiFi</span>
+                            <span>👨‍🏫 Faculty</span>
+                        </div>
+                        <p class="mt-2">Type your question below or use the <strong>Quick Questions</strong> on the left panel to get started! 😊</p>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typing Indicator (hidden by default) -->
+            <div class="typing-indicator" id="typingIndicator">
+                <div class="bot-avatar">
+                    <i class="{{ college.icon }}"></i>
+                </div>
+                <div class="typing-bubble">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="chat-input-area">
+                <div class="chat-input-wrapper">
+                    <button class="input-sidebar-btn d-lg-none" onclick="openSidebar()">
+                        <i class="fas fa-question-circle"></i>
+                    </button>
+                    <textarea id="userInput" class="chat-input" placeholder="Ask me anything about {{ college.short_name }}..."
+                              rows="1" onkeydown="handleKeyDown(event)" oninput="autoResize(this)"></textarea>
+                    <button class="send-btn" id="sendBtn" onclick="sendMessage()">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="input-hint">
+                    Press <kbd>Enter</kbd> to send &nbsp;|&nbsp; <kbd>Shift+Enter</kbd> for new line
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Image Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-dark border-0">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-white" id="imageModalLabel">Image</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0 text-center">
+                    <img id="modalImage" src="" alt="" class="img-fluid rounded">
+                </div>
+                <div class="modal-footer border-0">
+                    <p class="text-muted small w-100 text-center mb-0" id="modalCaption"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+    <script>
+        const COLLEGE_ID = "{{ college.id }}";
+        const VISITOR_NAME = "{{ visitor_name }}";
+    </script>
+    <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+</body>
+</html>

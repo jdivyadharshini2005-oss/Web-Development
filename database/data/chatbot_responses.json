@@ -1,0 +1,208 @@
+{
+  "global": {
+    "greetings": {
+      "keywords": ["hello", "hi", "hey", "good morning", "good afternoon", "good evening", "hai", "helo", "greetings", "namaste"],
+      "response": "👋 Hello! Welcome to Sri Shanmugha Educational Institution's Enquiry Chatbot! I'm here to help you with all your questions about our colleges. Feel free to ask me anything about admissions, courses, fees, facilities, hostel, placements, and more! 😊",
+      "type": "text"
+    },
+    "thanks": {
+      "keywords": ["thank you", "thanks", "thank u", "thx", "ty", "good", "helpful", "great"],
+      "response": "🙏 You're most welcome! It's our pleasure to assist you. If you have any more questions, please feel free to ask. We're always here to help you make the right choice for your future! 😊",
+      "type": "text"
+    },
+    "bye": {
+      "keywords": ["bye", "goodbye", "see you", "take care", "exit", "quit"],
+      "response": "👋 Thank you for visiting Sri Shanmugha Educational Institution! We hope we've answered all your queries. Feel free to visit our campus anytime or call us for more details. Have a wonderful day! 🌟",
+      "type": "text"
+    }
+  },
+  "engineering": {
+    "courses": {
+      "keywords": ["course", "department", "branch", "programme", "program", "degree", "study", "available", "all department", "which course", "what course", "subject"],
+      "response": "🎓 **Sri Shanmugha College of Engineering & Technology (SSCET)** offers the following B.E/B.Tech programmes:\n\n| Department | Code | Intake Seats |\n|---|---|---|\n| Computer Science & Engineering | CSE | 120 |\n| Information Technology | IT | 60 |\n| Artificial Intelligence & Data Science | AIDS | 60 |\n| Mechanical Engineering | MECH | 60 |\n| Electronics & Communication Engg | ECE | 60 |\n| Electrical & Electronics Engg | EEE | 60 |\n| Civil Engineering | CIVIL | 60 |\n\n✅ All programmes are **4-year B.E/B.Tech** degrees affiliated to **Anna University, Chennai** and approved by **AICTE**.\n\nWould you like to know the fees for any specific department? 😊",
+      "type": "text"
+    },
+    "fees_cse": {
+      "keywords": ["cse fee", "computer science fee", "cs fee", "cse fees", "computer fee", "cs fees"],
+      "response": "💰 **CSE (Computer Science & Engineering) Fee Details:**\n\n| Fee Head | Amount (Per Year) |\n|---|---|\n| Tuition Fee | ₹85,000 |\n| Special Fee | ₹12,000 |\n| Lab Fee | ₹8,000 |\n| **Total Annual Fee** | **₹1,05,000** |\n\n📋 Additional Info:\n- **Duration:** 4 Years (8 Semesters)\n- **Intake:** 120 Students\n- **Affiliation:** Anna University, Chennai\n\n💡 Scholarships available for merit students and government schemes (BC/MBC/SC/ST). Fee reimbursement available for eligible candidates!\n\nWant to know about admission process or other departments? 😊",
+      "type": "text"
+    },
+    "fees_it": {
+      "keywords": ["it fee", "information technology fee", "it fees", "information technology fees"],
+      "response": "💰 **IT (Information Technology) Fee Details:**\n\n| Fee Head | Amount (Per Year) |\n|---|---|\n| Tuition Fee | ₹78,000 |\n| Special Fee | ₹10,000 |\n| Lab Fee | ₹7,000 |\n| **Total Annual Fee** | **₹95,000** |\n\n📋 Additional Info:\n- **Duration:** 4 Years (8 Semesters)\n- **Intake:** 60 Students\n- **Affiliation:** Anna University, Chennai\n\n💡 Government scholarship and fee reimbursement available for eligible students!\n\nAny other questions? 😊",
+      "type": "text"
+    },
+    "fees_aids": {
+      "keywords": ["aids fee", "ai fee", "data science fee", "artificial intelligence fee", "aids fees", "ai fees", "data science fees"],
+      "response": "💰 **AIDS (Artificial Intelligence & Data Science) Fee Details:**\n\n| Fee Head | Amount (Per Year) |\n|---|---|\n| Tuition Fee | ₹90,000 |\n| Special Fee | ₹12,000 |\n| Lab Fee | ₹8,000 |\n| **Total Annual Fee** | **₹1,10,000** |\n\n📋 Additional Info:\n- **Duration:** 4 Years (8 Semesters)\n- **Intake:** 60 Students\n- **One of the most demanded courses** in today's tech industry!\n\n🚀 AIDS graduates are highly sought after by top companies like Google, Amazon, Microsoft and many AI startups!\n\nWant to know more? 😊",
+      "type": "text"
+    },
+    "fees_mech": {
+      "keywords": ["mech fee", "mechanical fee", "mechanical engineering fee", "mech fees", "mechanical fees"],
+      "response": "💰 **MECH (Mechanical Engineering) Fee Details:**\n\n| Fee Head | Amount (Per Year) |\n|---|---|\n| Tuition Fee | ₹70,000 |\n| Special Fee | ₹9,000 |\n| Lab Fee | ₹6,000 |\n| **Total Annual Fee** | **₹85,000** |\n\n📋 Additional Info:\n- **Duration:** 4 Years (8 Semesters)\n- **Intake:** 60 Students\n- Strong focus on **CAD/CAM, CNC, Automation** and **Manufacturing**\n\n💡 Students get hands-on training in our well-equipped workshop and mechanical labs!\n\nAny other questions? 😊",
+      "type": "text"
+    },
+    "fees_ece": {
+      "keywords": ["ece fee", "electronics fee", "communication fee", "ece fees"],
+      "response": "💰 **ECE (Electronics & Communication Engineering) Fee Details:**\n\n| Fee Head | Amount (Per Year) |\n|---|---|\n| Tuition Fee | ₹75,000 |\n| Special Fee | ₹9,000 |\n| Lab Fee | ₹6,000 |\n| **Total Annual Fee** | **₹90,000** |\n\n📋 Duration: 4 Years | Intake: 60 Students\n\nStudents are trained in **VLSI, Embedded Systems, IoT, 5G** and more! 😊",
+      "type": "text"
+    },
+    "fees_eee": {
+      "keywords": ["eee fee", "electrical fee", "eee fees", "electrical fees"],
+      "response": "💰 **EEE (Electrical & Electronics Engineering) Fee Details:**\n\n| Fee Head | Amount (Per Year) |\n|---|---|\n| Tuition Fee | ₹70,000 |\n| Special Fee | ₹9,000 |\n| Lab Fee | ₹6,000 |\n| **Total Annual Fee** | **₹85,000** |\n\n📋 Duration: 4 Years | Intake: 60 Students\n\nFocus areas: **Power Systems, Smart Grid, Electric Vehicles, Automation**! 😊",
+      "type": "text"
+    },
+    "fees_civil": {
+      "keywords": ["civil fee", "civil engineering fee", "civil fees"],
+      "response": "💰 **Civil Engineering Fee Details:**\n\n| Fee Head | Amount (Per Year) |\n|---|---|\n| Tuition Fee | ₹65,000 |\n| Special Fee | ₹9,000 |\n| Lab Fee | ₹6,000 |\n| **Total Annual Fee** | **₹80,000** |\n\n📋 Duration: 4 Years | Intake: 60 Students\n\nFocus areas: **Structural Engineering, Environmental Engineering, Construction Management**! 😊",
+      "type": "text"
+    },
+    "lab": {
+      "keywords": ["lab", "laboratory", "computer lab", "system", "computer", "facility"],
+      "response": "🖥️ **Computer Laboratory Facilities at SSCET:**\n\nOur state-of-the-art computer labs are equipped with the latest technology:\n\n✅ **300+ High-performance Desktop Systems**\n✅ Intel Core i7 / i9 processors with 16GB RAM\n✅ Latest software: MATLAB, AutoCAD, Solid Works, Visual Studio, Python IDE, Linux & Windows\n✅ **24/7 High-speed Internet (1 Gbps optical fiber)**\n✅ Air-conditioned labs for comfortable learning\n✅ **Dedicated labs per department** – CSE Lab, IT Lab, AIDS Lab, ECE Lab\n✅ Projectors and smart boards in every lab\n\n💬 *\"Our labs are not just rooms with computers – they are innovation hubs where ideas become reality!\"*\n\nHere's a glimpse of our computer lab:",
+      "type": "image",
+      "image": "computer_lab.png",
+      "image_caption": "SSCET State-of-the-Art Computer Laboratory (300+ Systems)"
+    },
+    "placement": {
+      "keywords": ["placement", "job", "career", "recruit", "company", "package", "salary", "offer", "campus", "hire", "employ"],
+      "response": "🏆 **Placement Excellence at SSCET:**\n\n📊 **Placement Statistics:**\n| Metric | Details |\n|---|---|\n| Overall Placement Rate | **92%** |\n| Highest Package Offered | **₹12 LPA** |\n| Average Package | **₹4.5 LPA** |\n| Companies Visited | **80+ per year** |\n\n🏢 **Top Recruiting Companies:**\n✅ TCS | Infosys | Wipro | HCL | Cognizant\n✅ Zoho | Tech Mahindra | Capgemini | Accenture\n✅ Amazon | IBM | L&T Infotech | Hexaware\n\n🎯 **Placement Support:**\n- Dedicated **Training & Placement Cell**\n- **Aptitude, Communication & Technical Training** from 2nd year\n- **Mock interviews and Group Discussions**\n- **Industry internships** every semester\n- Alumni network of **5000+ professionals**\n\nWe ensure every student gets placed! 😊",
+      "type": "text"
+    }
+  },
+  "pharmacy": {
+    "courses": {
+      "keywords": ["course", "department", "programme", "program", "degree", "study", "available", "all department", "which course", "what course"],
+      "response": "💊 **Sri Shanmugha College of Pharmacy (SSCOP)** offers the following programmes:\n\n| Programme | Duration | Annual Fee |\n|---|---|---|\n| B.Pharm (Bachelor of Pharmacy) | 4 Years | ₹65,000 |\n| Pharm.D (Doctor of Pharmacy) | 6 Years | ₹80,000 |\n| M.Pharm – Pharmaceutics | 2 Years | ₹75,000 |\n| D.Pharm (Diploma in Pharmacy) | 2 Years | ₹45,000 |\n\n✅ All programmes are **PCI & AICTE approved**, affiliated to **Tamil Nadu Dr. MGR Medical University**.\n\nB.Pharm graduates can work in hospitals, pharmaceutical companies, drug regulatory agencies, and research labs! 😊",
+      "type": "text"
+    },
+    "lab": {
+      "keywords": ["lab", "laboratory", "chemical lab", "physics lab", "pharmacology", "pharmaceutics lab"],
+      "response": "🔬 **Laboratory Facilities at SSCOP:**\n\nOur pharmacy college has world-class laboratory infrastructure:\n\n✅ **Pharmacognosy Lab** – Study of natural drugs & plant specimens\n✅ **Pharmaceutical Chemistry Lab** – Synthesis, analysis & quality testing\n✅ **Pharmacology Lab** – Drug action & animal studies\n✅ **Pharmaceutics Lab** – Drug formulation & dosage forms\n✅ **Pharmaceutical Analysis Lab** – HPLC, UV Spectrophotometer, GC equipment\n✅ **Microbiology Lab** – Sterility testing & microbiological assays\n✅ **Community Pharmacy (Drug Store)** – Real pharmacy practice environment\n\nHere's a glimpse of our pharmacy laboratory:",
+      "type": "image",
+      "image": "pharmacy_lab.png",
+      "image_caption": "SSCOP State-of-the-Art Pharmacy Laboratory"
+    },
+    "placement": {
+      "keywords": ["placement", "job", "career", "recruit", "company", "package", "salary", "offer"],
+      "response": "🏆 **Placement at SSCOP:**\n\n📊 **Placement Record:**\n| Metric | Details |\n|---|---|\n| Placement Rate | **88%** |\n| Highest Package | **₹8 LPA** |\n| Average Package | **₹3.5 LPA** |\n\n🏢 **Top Recruiters:**\n✅ Sun Pharma | Cipla | Dr. Reddy's | Lupin | Aurobindo\n✅ Apollo Hospitals | Fortis | Kauvery | AIIMS\n✅ Drug Regulatory Authority, Govt. Hospitals\n\nPharmacy graduates also have excellent scope in **research, drug regulatory affairs, clinical research** and **abroad opportunities**! 😊",
+      "type": "text"
+    }
+  },
+  "allied_health": {
+    "courses": {
+      "keywords": ["course", "department", "programme", "program", "degree", "study", "available", "all department", "which course", "what course"],
+      "response": "🏥 **Sri Shanmugha College of Allied Health Science (SSCAHS)** offers:\n\n| Programme | Duration | Annual Fee |\n|---|---|---|\n| B.Sc Medical Laboratory Technology | 3 Years | ₹55,000 |\n| B.Sc Radiology & Imaging Technology | 3 Years | ₹60,000 |\n| B.Sc Physiotherapy | 4.5 Years | ₹65,000 |\n| B.Sc Optometry | 3 Years | ₹55,000 |\n| B.Sc Cardiac Technology | 3 Years | ₹60,000 |\n| B.Sc Dialysis Technology | 3 Years | ₹58,000 |\n\n✅ All programmes affiliated to **Tamil Nadu Dr. MGR Medical University**.\n\nAllied health graduates are in **high demand** in hospitals, diagnostic centers, and clinics across India and abroad! 😊",
+      "type": "text"
+    },
+    "lab": {
+      "keywords": ["lab", "laboratory", "anatomy", "physiology", "clinical"],
+      "response": "🔬 **Laboratory Facilities at SSCAHS:**\n\n✅ **Anatomy Lab** – Fully equipped with specimens and models\n✅ **Physiology Lab** – Physiological monitoring equipment\n✅ **Pathology Lab** – Histopathology and clinical pathology\n✅ **Microbiology Lab** – Culture, staining & identification\n✅ **Biochemistry Lab** – Biochemical analysis equipment\n✅ **Radiology Suite** – X-ray, Ultrasound simulation\n✅ **Physiotherapy Lab** – Electrotherapy, Hydrotherapy units\n✅ **Clinical Skills Lab** – Patient simulation models\n\nHere's a glimpse of our allied health laboratory:",
+      "type": "image",
+      "image": "allied_health_lab.png",
+      "image_caption": "SSCAHS Advanced Allied Health Science Laboratory"
+    },
+    "placement": {
+      "keywords": ["placement", "job", "career", "recruit", "company", "package", "salary"],
+      "response": "🏆 **Placement at SSCAHS:**\n\n📊 **Placement Record:**\n| Metric | Details |\n|---|---|\n| Placement Rate | **85%** |\n| Highest Package | **₹6 LPA** |\n| Average Package | **₹3.0 LPA** |\n\n🏢 **Top Recruiters:**\n✅ Apollo Hospitals | Fortis | KIMS | Kauvery\n✅ Government Medical Colleges & Hospitals\n✅ Diagnostic Centers: Thyrocare, SRL, Dr. Lal PathLabs\n✅ International Opportunities in Middle East, UK, USA\n\nAllied health professionals are in **critical demand** worldwide! 😊",
+      "type": "text"
+    }
+  },
+  "nursing": {
+    "courses": {
+      "keywords": ["course", "department", "programme", "program", "degree", "study", "available", "all department", "which course", "what course", "nursing course"],
+      "response": "🩺 **Sri Shanmugha College of Nursing (SSCON)** offers:\n\n| Programme | Duration | Annual Fee |\n|---|---|---|\n| B.Sc Nursing | 4 Years + 6 months internship | ₹70,000 |\n| GNM (General Nursing & Midwifery) | 3 Years + 6 months internship | ₹50,000 |\n| M.Sc Nursing | 2 Years | ₹80,000 |\n| Post Basic B.Sc Nursing | 2 Years | ₹60,000 |\n\n✅ Affiliated to **Tamil Nadu Dr. MGR Medical University**\n✅ Approved by **Indian Nursing Council (INC)**\n✅ Recognized by **Tamil Nadu Nurses & Midwives Council**\n\nNursing graduates have **excellent job opportunities** in India and abroad (UK, USA, Middle East, Australia)! 😊",
+      "type": "text"
+    },
+    "lab": {
+      "keywords": ["lab", "laboratory", "simulation", "nursing lab", "midwifery"],
+      "response": "🔬 **Laboratory Facilities at SSCON:**\n\n✅ **Nursing Simulation Lab** – Advanced patient mannequins for clinical practice\n✅ **Fundamentals of Nursing Lab** – Beds, dressings, injections practice\n✅ **Midwifery Lab** – Obstetric models and birthing simulators\n✅ **Community Health Lab** – Public health tools & equipment\n✅ **Anatomy & Physiology Lab** – Human anatomy models\n✅ **Nutrition Lab** – Dietary planning and assessment\n✅ **Computer Lab** – Nursing informatics and digital health records\n\nHere's a glimpse of our nursing simulation laboratory:",
+      "type": "image",
+      "image": "nursing_lab.png",
+      "image_caption": "SSCON Advanced Nursing Simulation Laboratory"
+    },
+    "placement": {
+      "keywords": ["placement", "job", "career", "recruit", "company", "package", "salary", "nurse"],
+      "response": "🏆 **Placement at SSCON:**\n\n📊 **Placement Record:**\n| Metric | Details |\n|---|---|\n| Placement Rate | **90%** |\n| Highest Package | **₹7 LPA** |\n| Average Package | **₹3.2 LPA** |\n\n🏢 **Top Recruiters:**\n✅ Apollo Hospitals | AIIMS | Kauvery | Fortis\n✅ Government Hospitals (TNPSC Exams)\n✅ **International: UK NHS, UAE Hospitals, Saudi Arabia, Australia**\n\n🌍 SCON has an active international recruitment cell that helps nurses find opportunities abroad with attractive packages! 😊",
+      "type": "text"
+    }
+  },
+  "common": {
+    "hostel": {
+      "keywords": ["hostel", "accommodation", "room", "stay", "dormitory", "boarding", "lodge"],
+      "response": "🏠 **Hostel Facilities at Sri Shanmugha Educational Institution:**\n\nWe provide **comfortable and safe hostel accommodation** for both boys and girls:\n\n🛏️ **Room Facilities:**\n- Separate hostels for Boys & Girls\n- **2-3 students per room** (well-furnished)\n- Cot, mattress, pillow, study table & chair, wardrobe\n- **Attached bathrooms & clean restrooms** on every floor\n- Purified drinking water (RO Water) on every floor\n\n🍽️ **Mess Facilities:**\n- Nutritious **3 meals + snacks** per day\n- Hygienic kitchen with trained cooks\n- Special diet for health-conscious students\n\n🔒 **Security:**\n- **24/7 security guards** at hostel entrance\n- **CCTV cameras** inside & outside hostel\n- Biometric entry system\n- Warden on duty round the clock\n\n📱 **Other Facilities:**\n- WiFi connectivity in hostel rooms\n- Indoor games room\n- Study hall with good lighting\n- **Laundry facilities**\n\nHere's a glimpse of our clean and comfortable hostel rooms:",
+      "type": "image",
+      "image": "hostel_room.png",
+      "image_caption": "Sri Shanmugha Hostel – Clean, Comfortable Rooms"
+    },
+    "admission": {
+      "keywords": ["admission", "apply", "application", "how to join", "join", "enroll", "enrollment", "register", "registration", "how to admit", "process"],
+      "response": "📝 **Admission Process at Sri Shanmugha Educational Institution:**\n\n**STEP 1: Check Eligibility**\n- Engineering: 10+2 with PCM/PCB (45% for Gen, 40% for reserved)\n- Pharmacy: 10+2 with PCB or PCM (45%)\n- Allied Health/Nursing: 10+2 with Biology (Science stream)\n\n**STEP 2: Apply Online/Offline**\n- Visit our website or college directly\n- Fill the application form (₹500 application fee)\n- Submit with required documents\n\n**STEP 3: Documents Required**\n✅ 10th Mark Sheet & Certificate\n✅ 12th Mark Sheet & Certificate\n✅ Transfer Certificate (TC)\n✅ Community Certificate\n✅ Nativity Certificate\n✅ Passport size photos (10 nos.)\n✅ Aadhar Card\n\n**STEP 4: Counseling**\n- Engineering: Through **TNEA Counseling** (State Government)\n- Medical courses: Through **TNMC Counseling**\n- Management quota: Direct admission available\n\n**STEP 5: Fee Payment & Enrollment**\n- Pay the first installment of fee\n- Get your enrollment number & ID card\n- Attend orientation program\n\n📞 For guidance, call us: **+91 98765 43210** or visit the college directly!\n\nWe'll guide you through every step! 😊",
+      "type": "text"
+    },
+    "restroom": {
+      "keywords": ["restroom", "toilet", "washroom", "bathroom", "sanitation", "clean", "hygiene", "water"],
+      "response": "🚻 **Restroom & Water Facilities:**\n\nWe maintain **excellent sanitation and hygiene standards** across all our campuses:\n\n🚻 **Restroom Facilities:**\n- **Separate restrooms for Gents & Ladies on EVERY floor**\n- Clean, well-maintained toilets with proper ventilation\n- Modern sanitary fittings & flush systems\n- **Restrooms cleaned & sanitized 3 times daily** by dedicated staff\n- Soap dispensers, tissue paper & hand dryers available\n- Specially designed **differently-abled friendly restrooms** on ground floor\n\n💧 **Water Facilities:**\n- **RO purified drinking water dispensers on EVERY floor**\n- Hot & cold water dispensers in hostel blocks\n- 24/7 water supply with overhead tanks and pump backup\n- Regular water quality testing done every month\n\nWe believe **student hygiene and comfort** is our top priority! 😊",
+      "type": "text"
+    },
+    "safety": {
+      "keywords": ["safe", "safety", "security", "camera", "cctv", "danger", "protection", "secure", "surveillance"],
+      "response": "🔒 **Campus Safety & Security at Sri Shanmugha:**\n\nYour child's safety is our **highest priority**! Here's our comprehensive security system:\n\n📹 **CCTV Surveillance:**\n- **200+ CCTV cameras** installed across all campuses\n- **Every classroom** has CCTV coverage\n- All corridors, labs, library, canteen & parking monitored 24/7\n- Hostel entrances, staircases & common areas covered\n- Footage stored for **30 days** and reviewed by security team\n\n👮 **Security Personnel:**\n- Trained **security guards at main gate** (24/7)\n- Guards patrol campus at regular intervals\n- Biometric entry for staff & students\n- ID cards mandatory for all students & visitors\n\n🚨 **Emergency Systems:**\n- Fire extinguishers on every floor\n- Fire alarm system throughout campus\n- Emergency contact numbers displayed prominently\n- First aid room with trained nurse on campus\n\n📱 **Parent Communication:**\n- Biometric attendance – parents get SMS alerts for absence\n- Annual parent-teacher meetings\n- Principal's open-door policy for parents\n\nYour ward is in **completely safe hands** with us! 😊",
+      "type": "text"
+    },
+    "wifi": {
+      "keywords": ["wifi", "wi-fi", "internet", "network", "broadband", "data cable", "lan", "connectivity", "speed"],
+      "response": "📡 **Network & WiFi Infrastructure at Sri Shanmugha:**\n\nWe have one of the **most advanced digital infrastructure** systems:\n\n📡 **WiFi Network:**\n- **High-speed 1 Gbps optical fiber internet** connection\n- **WiFi access points on EVERY floor** of all buildings\n- Seamless WiFi coverage in classrooms, labs, library & hostel\n- **Over 150+ WiFi access points** across campus\n- Both indoor and outdoor WiFi coverage\n\n🖥️ **Evaluation Center (E-Center) on Each Floor:**\n- Every floor has a **dedicated digital evaluation center**\n- Online exam and assessment facilities\n- High-speed systems with secured internet for exams\n- Smart boards and e-learning tools integrated\n\n🔌 **Wired Network:**\n- **Structured LAN cabling** throughout all buildings\n- Data cables (Cat 6 / Fiber) in every classroom and lab\n- Dedicated high-speed lines for computer labs\n- Network switches with PoE (Power over Ethernet) in all blocks\n\n🌐 **Other Digital Services:**\n- **Google Workspace** for Education for all students\n- E-library access (online journals, research papers)\n- Learning Management System (LMS) for digital classes\n- Virtual classrooms for distance learning\n\nOur campus is **100% digitally connected** and smart! 😊",
+      "type": "text"
+    },
+    "faculty": {
+      "keywords": ["faculty", "staff", "teacher", "professor", "lecturer", "hod", "experience", "qualification", "teaching"],
+      "response": "👨‍🏫 **Faculty & Staff at Sri Shanmugha Educational Institution:**\n\nWe take pride in our **highly qualified and experienced faculty**:\n\n🎓 **Qualifications:**\n- **90%+ faculty hold Ph.D or M.Tech/M.Pharm/M.Sc degrees**\n- 15+ faculty with national and international research publications\n- Faculty trained at IITs, IIMs, and top universities\n- Regular Faculty Development Programs (FDP) conducted\n\n📊 **Faculty Strength:**\n| College | Total Faculty |\n|---|---|\n| Engineering (SSCET) | 200+ |\n| Pharmacy (SSCOP) | 60+ |\n| Allied Health (SSCAHS) | 50+ |\n| Nursing (SSCON) | 45+ |\n\n⭐ **Faculty Achievements:**\n- Faculty with **10-20 years** of industry & teaching experience\n- Guest lecturers from top MNCs and hospitals every semester\n- Faculty members are active researchers and consultants\n- Mentorship program: **Every 20 students has 1 dedicated mentor faculty**\n\n🏆 **Our faculty are not just teachers – they are mentors, researchers, and industry experts** who guide students to success! 😊",
+      "type": "text"
+    },
+    "auditorium": {
+      "keywords": ["auditorium", "stage", "event", "fest", "function", "hall", "convention", "open air", "seminar", "conference", "program"],
+      "response": "🎭 **Auditorium & Event Facilities at Sri Shanmugha:**\n\nWe have **world-class event infrastructure** for cultural, academic, and professional events!\n\n🏛️ **Closed Convention Center (Indoor Auditorium):**\n- **Capacity: 1500 seats** – fully air-conditioned\n- Professional **stage with lighting & sound system**\n- LED display screens for presentations\n- Backstage facilities for performers\n- Professional **sound-proof construction**\n- Used for: Graduation Day, Conferences, Seminars, Guest Lectures, Cultural Events\n\n🌳 **Open-Air Auditorium:**\n- **Capacity: 3000+ people**\n- Perfect for large events and college fests\n- Professional outdoor sound system\n- Flood lights for evening events\n- Used for: Annual Day, Sports Day, Cultural Fest, Inter-college Events\n\n🎉 **Annual Events & Fests:**\n- **SHANMUGHA FEST** – Annual Cultural Extravaganza (2-3 days)\n- **Tech Symposium** – Technical competitions & workshops\n- **Sports Day** – Inter-college athletics meet\n- **Graduation Ceremony** – Annual convocation\n- **National Day Celebrations** – Independence Day, Republic Day\n- **Guest Lectures** – Industry experts and alumni talks\n\nOur campus is full of energy and exciting events throughout the year! 🌟😊",
+      "type": "text"
+    },
+    "location": {
+      "keywords": ["location", "address", "where", "how to reach", "distance", "near", "city", "salem", "map", "route"],
+      "response": "📍 **Location of Sri Shanmugha Educational Institution:**\n\n🏫 **Campus Address:**\nSri Shanmugha Educational Institutions,\nSalem – Namakkal Highway, Pullipalayam,\nSalem District – 636308, Tamil Nadu, India.\n\n🗺️ **How to Reach:**\n- **By Bus:** Regular bus services from Salem city (30 mins from Salem Bus Stand)\n- **By Train:** Nearest station: Salem Junction (25 km)\n- **By Air:** Nearest airport: Coimbatore International Airport (120 km)\n- **By Car/Bike:** Easily accessible via Salem-Namakkal National Highway\n\n📞 **Contact:**\n- Phone: +91 98765 43210\n- Email: info@srishanmugha.edu.in\n\nFree transport facility available for day-scholars from nearby areas! 😊",
+      "type": "text"
+    },
+    "transport": {
+      "keywords": ["transport", "bus", "vehicle", "commute", "travel", "day scholar"],
+      "response": "🚌 **Transport Facilities at Sri Shanmugha:**\n\nWe provide **extensive transport services** for students and staff:\n\n✅ **30+ College Buses** covering major routes\n✅ Routes cover: **Salem City, Namakkal, Attur, Rasipuram, Tiruchengode** and nearby towns\n✅ **Air-conditioned buses** available\n✅ **GPS-tracked vehicles** for parent monitoring\n✅ Experienced and licensed drivers\n✅ Female attendant on ladies' buses\n✅ Affordable and subsidized transport fees\n\nOur transport ensures **safe and comfortable commute** for all students! 😊",
+      "type": "text"
+    },
+    "scholarship": {
+      "keywords": ["scholarship", "financial aid", "fee concession", "merit", "poor", "economically", "sc st", "bc mbc", "government scheme"],
+      "response": "🎓 **Scholarship & Financial Aid:**\n\nWe ensure that **no deserving student is denied education** due to financial constraints:\n\n🏛️ **Government Scholarships:**\n✅ **BC/MBC/DNC/DNT Scholarship** – Free education up to ₹50,000/year\n✅ **SC/ST Scholarship** – Full fee reimbursement\n✅ **Minority Scholarship** – For minority community students\n✅ **Anna University Merit Scholarship**\n\n🏫 **Institutional Scholarships:**\n✅ **Merit Scholarship** – Top 3 students get 50% fee waiver\n✅ **Sports Quota** – Special fee concession for state/national players\n✅ **Management Concession** – On case-by-case basis\n\n💳 **Financial Support:**\n- **Education Loan assistance** (partnered with SBI, Indian Bank, Canara Bank)\n- **Installment facility** for fee payment\n- Alumni scholarship fund for needy students\n\nDon't let finances be a barrier! Contact our admission office for personalized guidance! 😊",
+      "type": "text"
+    },
+    "sports": {
+      "keywords": ["sport", "sports", "game", "cricket", "football", "basketball", "ground", "gym", "fitness", "outdoor"],
+      "response": "🏆 **Sports & Physical Education at Sri Shanmugha:**\n\nWe believe in the **holistic development** of every student:\n\n⚽ **Sports Facilities:**\n✅ **Cricket Ground** – Full-size pitch with practice nets\n✅ **Football Ground** – FIFA standard grass ground\n✅ **Basketball Court** – Two full-size courts (indoor + outdoor)\n✅ **Volleyball Court** – Two courts\n✅ **Badminton Courts** – 4 indoor courts\n✅ **Table Tennis** – 5 tables\n✅ **Athletics Track** – 400m running track\n✅ **Gymnasium** – Modern equipment, certified trainers\n✅ **Yoga & Meditation Hall**\n\n🏅 **Achievements:**\n- Students participated in **Anna University Zone & Inter-university tournaments**\n- National level players in **cricket, kabaddi & athletics**\n- Annual **Sports Day** with inter-college competitions\n\nSports is an integral part of our curriculum! 😊",
+      "type": "text"
+    },
+    "library": {
+      "keywords": ["library", "book", "journal", "reading", "study", "research", "digital library", "e-library"],
+      "response": "📚 **Library Facilities at Sri Shanmugha:**\n\nOur **Central Library** is a knowledge hub with rich academic resources:\n\n📖 **Resources:**\n✅ **50,000+ books** covering all subjects\n✅ **200+ national & international journals**\n✅ **E-Library** with access to **IEEE, Springer, Elsevier, PubMed** databases\n✅ Previous year question papers & study materials\n✅ Reference section with encyclopedias & handbooks\n\n🖥️ **Digital Facilities:**\n✅ **100 reading stations** with computers\n✅ High-speed internet for online research\n✅ Printer, scanner & photocopy facility\n✅ OPAC (Online Public Access Catalog) system\n\n⏰ **Timings:**\n- Monday to Friday: 8:00 AM – 8:00 PM\n- Saturday: 8:00 AM – 5:00 PM\n- 24-hour reading hall for exam season\n\n📚 Reading changes lives, and we provide the best resources for it! 😊",
+      "type": "text"
+    },
+    "canteen": {
+      "keywords": ["canteen", "food", "mess", "eat", "lunch", "breakfast", "dinner", "cafeteria", "snack"],
+      "response": "🍽️ **Food & Canteen Facilities:**\n\nWe believe **good nutrition = good performance**!\n\n🍛 **Campus Canteen:**\n✅ Spacious canteen seating **500+ students** at once\n✅ Hygienic food preparation in a fully equipped kitchen\n✅ **Variety of South Indian & North Indian meals**\n✅ Breakfast, Lunch, Evening Snacks & Dinner\n✅ Affordable prices – meal combo from ₹30\n✅ Regular food quality checks by the administration\n\n🥗 **Menu Includes:**\n- Rice, Chapati, Sambar, Variety Rice\n- Fresh fruits and juices\n- Snacks: Samosa, Bajji, Cutlet, Noodles\n- Tea, Coffee, Fresh Juice counters\n\n🏠 **Hostel Mess:**\n- Separate mess for hostel students\n- Monthly menu plan displayed\n- Special Sunday menu (biryani/special dishes)\n\nHealthy and tasty food for a productive day! 😊",
+      "type": "text"
+    },
+    "about": {
+      "keywords": ["about", "overview", "institution", "history", "founder", "management", "group"],
+      "response": "🏛️ **About Sri Shanmugha Educational Institution:**\n\nSri Shanmugha Educational Institutions is a **premier educational group** in Tamil Nadu, dedicated to providing quality education that combines academic excellence with character development.\n\n📋 **Institution Overview:**\n| Details | Information |\n|---|---|\n| Founded | 2008 |\n| Location | Salem, Tamil Nadu |\n| Colleges | 4 Professional Colleges |\n| Total Students | 5000+ |\n| Total Faculty | 350+ |\n| Campus Area | 100+ acres |\n\n🏫 **Our Colleges:**\n1. Sri Shanmugha College of Engineering & Technology (SSCET)\n2. Sri Shanmugha College of Pharmacy (SSCOP)\n3. Sri Shanmugha College of Allied Health Science (SSCAHS)\n4. Sri Shanmugha College of Nursing (SSCON)\n\n🎯 **Our Vision:** To be the most preferred institution of academic excellence that nurtures students to become global professionals.\n\n🎯 **Our Mission:** To impart quality education, inculcate professional ethics and develop leadership qualities in students.\n\nWe are committed to shaping the **future leaders of tomorrow**! 😊",
+      "type": "text"
+    },
+    "default": {
+      "response": "🤔 That's an interesting question! I may not have the exact answer for that right now. However, our expert admission counselors are always ready to help you!\n\n📞 **Contact Us Directly:**\n- **Phone:** +91 98765 43210\n- **Email:** info@srishanmugha.edu.in\n- **Visit:** Salem – Namakkal Highway, Pullipalayam, Salem – 636308\n\n⏰ **Office Hours:** Monday to Saturday, 9:00 AM – 5:00 PM\n\nYou can also try asking me about:\n- Courses & Fees\n- Hostel Facilities\n- Admission Process\n- Placements\n- Lab Facilities\n- WiFi & Network\n- Safety & Security\n- Faculty & Staff\n\nIs there anything else I can help you with? 😊",
+      "type": "text"
+    }
+  }
+}
